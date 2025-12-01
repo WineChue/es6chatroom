@@ -1,0 +1,49 @@
+Go to console > create project > uncheck > uncheck > create 
+
+ 
+Clcik "Project overview"> Project setting >General > web icon > "chatroomapp" create > continue to console 
+
+and "CDN" will apply ....
+
+
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyAZUFhkHQ_EaNTN6TBF0ZhtZBo0p6SuxOk",
+    authDomain: "es6-b2-project-22aac.firebaseapp.com",
+    projectId: "es6-b2-project-22aac",
+    storageBucket: "es6-b2-project-22aac.firebasestorage.app",
+    messagingSenderId: "419053887499",
+    appId: "1:419053887499:web:a5d76590794a44ef50270e"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+
+--------------------------------------------------------------
+
+=> Create database 
+
+Build > Firestore database > create database 
+1.select edition > standard edition > click "Next"
+2.database Id & location 
+    database Id is default 
+    location = asia-southeast1 (Singapore)
+    Configure = start in production mode > and "Create"
+
+
+=> Error for writing (PERMISSION DENIED)
+
+Build > Firestore database > Rules >where false >to "true" and publish 
+
+---------------------------------------------------
+
+
+
+
